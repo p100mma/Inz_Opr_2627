@@ -1,0 +1,3 @@
+[submodule "examples/advanced_room_booking_system"]
+	path = examples/advanced_room_booking_system
+	url = https://github.com/p100mma/advanced_room_booking_system.git
