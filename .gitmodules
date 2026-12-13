@@ -1,3 +1,6 @@
 [submodule "examples/advanced_room_booking_system"]
 	path = examples/advanced_room_booking_system
 	url = https://github.com/p100mma/advanced_room_booking_system.git
+[submodule "mock_webpage_nfr_testing"]
+	path = examples/mock_webpage_nfr_testing
+	url = https://github.com/p100mma/mock_webpage_nfr_testing
